@@ -1,0 +1,7 @@
+{
+  "type": "tool",
+  "tools": {
+    "can_invoke": true,
+    "allowed_tools": ["shell"]
+  }
+}

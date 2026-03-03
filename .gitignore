@@ -1,0 +1,3 @@
+target/
+*.core.wasm
+.DS_Store
